@@ -11,3 +11,4 @@
 4. Висновки.
 Звіт здається разом з презентацією (захист). До документації додається
 робочий прототип, який містить ключовий функціонал спроектованого ПЗ.
+https://docs.google.com/document/d/1EDmDnzqvaYShN5mKtDDpfDnD_NdZiM90JVBVjxgDPbs/edit?usp=sharing
